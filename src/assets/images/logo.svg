@@ -1,0 +1,30 @@
+<svg width="220" height="220" viewBox="0 0 220 220"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Gradient -->
+  <defs>
+    <linearGradient id="adconnectGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circle -->
+  <circle cx="110" cy="110" r="100" fill="url(#adconnectGradient)"/>
+
+  <!-- Inner Connection Icon -->
+  <circle cx="90" cy="85" r="6" fill="#ffffff"/>
+  <circle cx="130" cy="85" r="6" fill="#ffffff"/>
+  <line x1="96" y1="85" x2="124" y2="85"
+        stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Brand Name -->
+  <text x="110" y="130"
+        text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="28"
+        font-weight="700"
+        fill="#ffffff">
+    Ad<tspan font-weight="500">Connect</tspan>
+  </text>
+</svg>

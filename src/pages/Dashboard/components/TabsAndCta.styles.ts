@@ -1,0 +1,61 @@
+import { makeStyles } from '@mui/styles'
+
+export const useTabsAndCtaStyles = makeStyles(() => ({
+  root: {
+    marginBottom: 24,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 16,
+    flexWrap: 'wrap',
+  },
+  tabsContainer: {
+    display: 'inline-flex',
+    gap: 6,
+    padding: 6,
+    borderRadius: 999,
+    border: '1px solid rgba(255,255,255,0.12)',
+    background: 'rgba(0,0,0,0.18)',
+    backdropFilter: 'blur(18px)',
+    flexWrap: 'wrap',
+  },
+  tabButton: {
+    textTransform: 'none',
+    fontWeight: 800,
+    fontSize: 12.5,
+    paddingLeft: 14,
+    paddingRight: 14,
+    paddingTop: 6,
+    paddingBottom: 6,
+    borderRadius: 999,
+    color: '#ffffff',
+  },
+  tabButtonActive: {
+    textTransform: 'none',
+    fontWeight: 800,
+    fontSize: 12.5,
+    paddingLeft: 14,
+    paddingRight: 14,
+    paddingTop: 6,
+    paddingBottom: 6,
+    borderRadius: 999,
+    color: '#ffffff !important',
+    background:
+      'linear-gradient(135deg, rgba(59, 130, 246, 0.26) 0%, rgba(30, 64, 175, 0.18) 100%)',
+    border: '1px solid rgba(59, 130, 246, 0.35)',
+  },
+  addSpaceButton: {
+    textTransform: 'none',
+    fontWeight: 900,
+    paddingLeft: 20,
+    paddingRight: 20,
+    paddingTop: 8,
+    paddingBottom: 8,
+    borderRadius: 999,
+    background:
+      'linear-gradient(135deg, rgba(59, 130, 246, 0.34) 0%, rgba(37, 99, 235, 0.20) 100%)',
+    border: '1px solid rgba(59, 130, 246, 0.45)',
+    color: '#c7d2fe',
+    boxShadow: '0 12px 34px rgba(0,0,0,0.45)',
+  },
+}))
